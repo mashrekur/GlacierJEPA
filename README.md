@@ -5,6 +5,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+<a href="https://doi.org/10.5281/zenodo.20792802"><img src="https://zenodo.org/badge/1276646623.svg" alt="DOI"></a>
+
 Code accompanying the manuscript in preparation for *Environmental Research Letters*. The work treats coupled subglacial-hydrology and ice-dynamics simulations (SHAKTI inside ISSM) of four contrasting glaciers as a controlled laboratory. It uses interpretable machine learning, from linear models to an LSTM, to recover what controls basal sliding, then builds a fleet of self-supervised graph encoders, one joint-embedding predictive architecture (JEPA) per glacier, queried through a routing language-model agent.
 
 The four sites are Drang Drung (Ladakh, Himalaya), Helheim (southeast Greenland), Thwaites (Antarctica), and a northwest Greenland system. Simulations are provided by the second author; the remote-sensing layers are sampled at each mesh vertex from Google Earth Engine.
