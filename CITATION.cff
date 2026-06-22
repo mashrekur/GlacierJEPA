@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper and this repository."
+title: "GlacierJEPA: interpretable machine learning and self-supervised embeddings for subglacial processes"
+authors:
+  - family-names: Rahman
+    given-names: Mashrekur
+    affiliation: "Dartmouth Libraries, Dartmouth College, Hanover, NH, USA"
+    email: mashrekur.rahman@dartmouth.edu
+  - family-names: Sommers
+    given-names: Aleah
+    affiliation: "Thayer School of Engineering, Dartmouth College, Hanover, NH, USA"
+date-released: 2026-01-01
+license: MIT
+keywords:
+  - glaciology
+  - subglacial hydrology
+  - machine learning
+  - interpretability
+  - self-supervised learning
+  - ice dynamics
